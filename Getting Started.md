@@ -23,5 +23,5 @@ If you have put the A/Ds on the resistor divider PCB the connections back to the
 Connect the Beaglebone up to your computer and SSH to it, if you are not sure how to do this do a google shearch "SSH Beaglebone". Adafruit has some good tutorials on getting started with the Beaglebone.
 
 If your Beaglebone has access to the internet you can download the software with the command
-"git clone 
+"git clone https://github.com/simat/BatteryMonitor.git" 
  
