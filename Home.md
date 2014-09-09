@@ -8,3 +8,6 @@ Rather than the more typical approach of a dedicated circuit I have chosen the B
 
 Using the ADS1115 four channel 16 bit A/Ds makes the interface between the battery and the Beaglebone easy, requiring just a resistor divider circuit, yet the 15 bit resolution in single ended mode gives a resolution of around 1mV for a 24 volt battery. The ADS1115 also has an on chip op amp with up to  8 times amplification which when used if differentual mode gives 16 bit resolution with an input of +/- 256mV which makes it possible to measure battery current easily and accurately using just a 50mV shunt . Added to this, Adafruit make a PCB with this chip which costs only US$14.95 which means you don't have to solder a chip with 0.5mm pin spacing.
 
+Some sample output from the program can be found [here](https://github.com/simat/BatteryMonitor/wiki/Sample-Output)
+
+If you keen to continue look [here](https://github.com/simat/BatteryMonitor/wiki/Getting-Started)
