@@ -15,13 +15,31 @@ This is done as per the circuit diagram, the ADS1115 A/Ds, can either be placed 
 
 ## Next we connect it all together
 
-Set the power supply voltage to 5 volts, this can be connected to the Beaglebone via the 'Cape Expansion Headers' connector P9 pins 5 and 6. The Beaglebone negative (DGND P9 pins 1 and 2) and the power supply negative should be connected back to the resistor divider board to avoid ground loops. There should only be one negative wire back to the battery negative terminal.
+Set the power supply voltage output to 5 volts. Connect to the Beaglebone via the 'Cape Expansion Headers' connector P9 pins 5 and 6. The Beaglebone negative (DGND P9 pins 1 and 2) and the power supply negative should be connected back to the resistor divider board to avoid ground loops. There should only be one negative wire back to the battery negative terminal.
 
-If you have put the A/Ds on the resistor divider PCB the connections back to the Beaglebone via the Headers will be I2C2_SCL on P9 pin 19 and I2C2_SDA on P9 pin 20 and the 3.3 volt power supply to the A/Ds on P9 VDD_ADC on P9 pin 32. 
+If you have put the A/Ds on the resistor divider PCB the connections back to the Beaglebone via the Headers will be I2C2_SCL on P9 pin 19 and I2C2_SDA on P9 pin 20 and the 3.3 volt power supply to the A/Ds on P9 VDD_ADC on P9 pin 32.
+
+When all the other connections are done the power supply can be connected up to the battery positive supply via a fused circuit. It might be worth putting a switch on the positive supply so you can turn the Beaglebone off.
 
 ## Software
 Connect the Beaglebone up to your computer and SSH to it, if you are not sure how to do this do a google shearch "SSH Beaglebone". Adafruit has some good tutorials on getting started with the Beaglebone.
 
 If your Beaglebone has access to the internet you can download the software with the command
-"git clone https://github.com/simat/BatteryMonitor.git" 
+"git clone https://github.com/simat/BatteryMonitor.git"
+
+Change directory to where the code has been downloaded to
+"cd BatteryMonitor"
+
+Copy the appropriate config file and name it "battery.cfg"
+
+Start Python
+"python"
+
+Load the Battery Monitoring software
+"import batteries"
+
+Start the Battery Monitoring deamon
+"batteries.deamon()
+
+You should see output from the deamon showing you the battery voltages.
  
