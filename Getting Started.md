@@ -42,4 +42,10 @@ Start the Battery Monitoring deamon
 "batteries.deamon()
 
 You should see output from the deamon showing you the battery voltages.
+
+The deamon can be stopped by typing 
+ctrl-C
+
+Then you can exit python by typing
+ctrl-D
  
