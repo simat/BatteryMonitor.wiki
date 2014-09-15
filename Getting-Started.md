@@ -11,7 +11,7 @@
 
 ## Secondly you will need to make up the resistor divider board 
 
-This is done as per the circuit diagram, the ADS1115 A/Ds, can either be placed on the resistor divider board which is now my preference but not the way I made my first unit or on a [Beaglebone Protocape](http://www.adafruit.com/products/572) or equivalent
+This is done as per the [circuit diagram](https://github.com/simat/BatteryMonitor/BatteryMonitor.pdf), the ADS1115 A/Ds, can either be placed on the resistor divider board which is now my preference but not the way I made my first unit or on a [Beaglebone Protocape](http://www.adafruit.com/products/572) or equivalent
 
 ## Next we connect it all together
 
