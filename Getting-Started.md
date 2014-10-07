@@ -30,7 +30,7 @@ If your Beaglebone has access to the internet you can download the software with
 Change directory to where the code has been downloaded to
 "cd BatteryMonitor"
 
-Copy the appropriate config file and name it "battery.cfg"
+Copy the appropriate config file and name it "battery.cfg". Copy the appropriate starting summary file and name it 'summary'
 
 Start Python
 "python"
