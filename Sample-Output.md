@@ -1,4 +1,4 @@
-Here is some sample output from the program
+***Here is some sample output from the program
 
 ### sample of realtime data sent to the terminal
 20140909235931 3.276 3.272 3.274 3.273 3.274 3.275 3.274 3.274 26.21 0.004 2.3 182.52  
@@ -74,12 +74,12 @@ deltav = [0.004, 0.262, 0.262]
 amps = [-35.9, 192.3]  
 ah = [-7.15, 95.64, 188.39, 14199]  
 
-'maxvoltages' is the maximum voltage measured over the time period of each cell and the pack as a whole 
-'minnoload' is the minimum voltage measured over the time period of each cell and the pack as a whole with a load of less than 10A  
-'minvoltages' is the minimum voltage measured over the time period for each cell and the pack as a whole  
-'deltav' is the difference in voltage between the highest and lowest cell in mV measured over the time period, the first reading is the lowest difference, the second in the maximum difference with a load less than 10A, the third is the maximum difference  
-'amps' is the maximum charge and maximum discharge current measured over the time period, negative is charge  
-'ah' is the DOD of the battery in Ah measured over the time period, my pack has a nominal rating of 360Ah, the first figure is the lowest DOD, with 0 being 'full', the second figure if the average DOD over the period, the third figure if the maximum DOD (360 should be empty), the forth figure is the number of samples the average is taken over, there is a minute between samples.  
+*maxvoltages* is the maximum voltage measured over the time period of each cell and the pack as a whole 
+*minnoload* is the minimum voltage measured over the time period of each cell and the pack as a whole with a load of less than 10A  
+*minvoltages* is the minimum voltage measured over the time period for each cell and the pack as a whole  
+*deltav* is the difference in voltage between the highest and lowest cell in mV measured over the time period, the first reading is the lowest difference, the second in the maximum difference with a load less than 10A, the third is the maximum difference  
+*amps* is the maximum charge and maximum discharge current measured over the time period, negative is charge  
+*ah* is the DOD of the battery in Ah measured over the time period, my pack has a nominal rating of 360Ah, the first figure is the lowest DOD, with 0 being 'full', the second figure if the average DOD over the period, the third figure if the maximum DOD (360 should be empty), the forth figure is the number of samples the average is taken over, there is a minute between samples.  
 
 I am now doing some hardware filtering so the large AC deltav voltages have dissapeared
 
