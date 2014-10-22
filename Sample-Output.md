@@ -13,101 +13,96 @@
 First number is the datestamp, next 8 numbers are the individual cell voltages, next is the overall battery voltage, next is the voltage difference between the cells, next is the battery current and last is the SOC in ah.
 
 ### Sample Battery Summary statistics
-[current]  
-timestamp = '20141008182806 '  
-maxvoltages = [3.27, 3.269, 3.268, 3.273, 3.271, 3.269, 3.286, 3.273, 26.2]  
-minnoload = [3.27, 3.269, 3.268, 3.273, 3.271, 3.269, 3.286, 3.273, 26.2]  
-minvoltages = [3.27, 3.269, 3.268, 3.273, 3.271, 3.269, 3.286, 3.273, 26.2]  
-deltav = [0.018, 0.018, 0.018]  
-amps = [8.4, 8.4]  
-ah = [100.66, 100.66, 100.66, 0]  
+[current]
+timestamp = '20141022221607 '
+maxvoltages = [3.306, 3.298, 3.301, 3.305, 3.309, 3.309, 3.327, 3.313, 26.49]
+minnoload = [3.306, 3.298, 3.301, 3.305, 3.309, 3.309, 3.327, 3.313, 26.49]
+minvoltages = [3.306, 3.298, 3.301, 3.305, 3.309, 3.309, 3.327, 3.313, 26.49]
+deltav = [0.029, 0.029, 0.029]
+amps = [2.6, 2.6]
+ah = [97.06, 97.06, 97.06, 0, 0.0, 0.04]
 
-[hour]  
-timestamp = '20141008182806 '  
-maxvoltages = [3.295, 3.291, 3.291, 3.296, 3.295, 3.293, 3.31, 3.296, 26.39]  
-minnoload = [3.27, 3.269, 3.268, 3.273, 3.271, 3.269, 3.286, 3.273, 26.2]  
-minvoltages = [3.229, 3.225, 3.222, 3.224, 3.216, 3.226, 3.231, 3.224, 25.83]  
-deltav = [0.013, 0.02, 0.035]  
-amps = [6.5, 95.3]  
-ah = [86.73, 92.88, 100.66, 28]  
+[hour]
+timestamp = '20141022221607 '
+maxvoltages = [3.306, 3.3, 3.303, 3.307, 3.309, 3.31, 3.329, 3.314, 26.49]
+minnoload = [3.299, 3.294, 3.297, 3.302, 3.304, 3.305, 3.321, 3.305, 26.46]
+minvoltages = [3.299, 3.294, 3.297, 3.302, 3.304, 3.305, 3.321, 3.305, 26.46]
+deltav = [0.026, 0.031, 0.031]
+amps = [2.6, 7.0]
+ah = [95.98, 96.67, 97.06, 16, 0.0, 1.21]
 
-[currentday]  
-timestamp = '20141008182806 '  
-maxvoltages = [3.458, 3.481, 3.462, 3.492, 3.462, 3.463, 3.508, 3.506, 27.86]  
-minnoload = [3.255, 3.254, 3.25, 3.255, 3.255, 3.257, 3.286, 3.25, 26.09]  
-minvoltages = [3.214, 3.212, 3.202, 3.212, 3.2, 3.215, 3.231, 3.211, 25.73]  
-deltav = [0.008, 0.052, 0.052]  
-amps = [-35.0, 106.1]  
-ah = [-4.17, 59.18, 100.66, 1108]  
+[currentday]
+timestamp = '20141022221607 '
+maxvoltages = [3.43, 3.442, 3.43, 3.457, 3.431, 3.441, 3.509, 3.501, 27.66]
+minnoload = [3.285, 3.284, 3.282, 3.29, 3.286, 3.284, 3.298, 3.285, 26.32]
+minvoltages = [3.245, 3.24, 3.236, 3.245, 3.227, 3.247, 3.228, 3.236, 25.95]
+deltav = [0.009, 0.082, 0.082]
+amps = [-30.1, 112.4]
+ah = [-4.77, 65.45, 102.11, 1336, -118.56, 120.45]
 
-[prevday]  
-timestamp = '20141008000009 '  
-maxvoltages = [3.373, 3.376, 3.375, 3.38, 3.38, 3.376, 3.393, 3.379, 27.05]  
-minnoload = [3.26, 3.258, 3.261, 3.257, 3.263, 3.257, 3.267, 3.26, 26.11]  
-minvoltages = [3.175, 3.161, 3.168, 3.16, 3.151, 3.181, 3.163, 3.175, 25.36]  
-deltav = [0.004, 0.056, 0.056]  
-amps = [-29.8, 111.7]  
-ah = [61.0, 109.61, 163.9, 1440]  
-[monthtodate]  
-timestamp = '20141008182806 '  
-maxvoltages = [3.467, 3.486, 3.465, 3.505, 3.464, 3.463, 3.508, 3.506, 27.86]  
-minnoload = [3.254, 3.254, 3.25, 3.255, 3.255, 3.196, 3.261, 3.25, 26.07]  
-minvoltages = [3.161, 3.157, 3.151, 3.158, 3.13, 3.177, 3.129, 3.161, 25.27]  
-deltav = [0.004, 0.262, 0.262]  
-amps = [-35.9, 189.9]  
-ah = [-7.15, 86.37, 188.39, 11188]  
+[prevday]
+timestamp = '20141022000008 '
+maxvoltages = [3.363, 3.365, 3.363, 3.369, 3.366, 3.363, 3.381, 3.364, 26.94]
+minnoload = [3.259, 3.254, 3.26, 3.256, 3.256, 3.251, 3.261, 3.255, 26.11]
+minvoltages = [3.194, 3.196, 3.18, 3.195, 3.172, 3.197, 3.198, 3.177, 25.53]
+deltav = [0.007, 0.035, 0.035]
+amps = [-25.6, 113.9]
+ah = [71.18, 141.53, 210.18, 1440, -150.74, 45.36]
 
-[yeartodate]  
-timestamp = '20141008182806 '  
-maxvoltages = [3.467, 3.486, 3.465, 3.505, 3.464, 3.463, 3.508, 3.506, 27.86]  
-minnoload = [3.254, 3.254, 3.25, 3.255, 3.255, 3.196, 3.261, 3.25, 26.07]  
-minvoltages = [3.161, 3.157, 3.151, 3.158, 3.13, 3.177, 3.129, 3.161, 25.27]  
-deltav = [0.004, 0.262, 0.262]  
-amps = [-35.9, 189.9]  
-ah = [-7.15, 86.37, 188.39, 11188]  
+[monthtodate]
+timestamp = '20141022221607 '
+maxvoltages = [3.43, 3.442, 3.43, 3.457, 3.431, 3.441, 3.509, 3.501, 27.66]
+minnoload = [3.235, 3.231, 3.235, 3.236, 3.239, 3.237, 3.248, 3.233, 25.92]
+minvoltages = [3.114, 3.112, 3.093, 3.11, 3.078, 3.119, 3.117, 3.095, 24.86]
+deltav = [0.004, 0.082, 0.082]
+amps = [-30.7, 173.9]
+ah = [-4.77, 108.33, 210.18, 11640, -355.1, 273.94]
 
-[alltime]  
-timestamp = '20141008182806 '  
-maxvoltages = [3.467, 3.486, 3.465, 3.505, 3.464, 3.463, 3.508, 3.506, 27.86]  
-minnoload = [3.254, 3.254, 3.25, 3.255, 3.255, 3.196, 3.261, 3.25, 26.07]  
-minvoltages = [3.144, 3.15, 3.13, 3.14, 3.12, 3.139, 3.129, 3.13, 25.13]  
-deltav = [0.004, 0.262, 0.262]  
-amps = [-35.9, 192.3]  
-ah = [-7.15, 95.64, 188.39, 14199]  
+[yeartodate]
+timestamp = '20141022221607 '
+maxvoltages = [3.43, 3.442, 3.43, 3.457, 3.431, 3.441, 3.509, 3.501, 27.66]
+minnoload = [3.235, 3.231, 3.235, 3.236, 3.239, 3.237, 3.248, 3.233, 25.92]
+minvoltages = [3.114, 3.112, 3.093, 3.11, 3.078, 3.119, 3.117, 3.095, 24.86]
+deltav = [0.004, 0.082, 0.082]
+amps = [-30.7, 173.9]
+ah = [-4.77, 108.33, 210.18, 11640, -355.1, 273.94]
+
+[alltime]
+timestamp = '20141022221607 '
+maxvoltages = [3.43, 3.442, 3.43, 3.457, 3.431, 3.441, 3.509, 3.501, 27.66]
+minnoload = [3.235, 3.231, 3.235, 3.236, 3.239, 3.237, 3.248, 3.233, 25.92]
+minvoltages = [3.114, 3.112, 3.093, 3.11, 3.078, 3.119, 3.117, 3.095, 24.86]
+deltav = [0.004, 0.082, 0.082]
+amps = [-30.7, 173.9]
+ah = [-4.77, 108.33, 210.18, 11640, -355.1, 273.94]
 
 **maxvoltages** is the maximum voltage measured over the time period of each cell and the pack as a whole   
 **minnoload** is the minimum voltage measured over the time period of each cell and the pack as a whole with a load of less than 10A  
 **minvoltages** is the minimum voltage measured over the time period for each cell and the pack as a whole  
 **deltav** is the difference in voltage between the highest and lowest cell in mV measured over the time period, the first reading is the lowest difference, the second in the maximum difference with a load less than 10A, the third is the maximum difference  
 **amps** is the maximum charge and maximum discharge current measured over the time period, negative is charge  
-**ah** is the DOD of the battery in Ah measured over the time period, my pack has a nominal rating of 360Ah, the first figure is the lowest DOD, with 0 being 'full', the second figure if the average DOD over the period, the third figure if the maximum DOD (360 should be empty), the forth figure is the number of samples the average is taken over, there is a minute between samples.  
+**ah** is the DOD of the battery in Ah measured over the time period, my pack has a nominal rating of 360Ah, the first figure is the lowest DOD, with 0 being 'full', the second figure if the average DOD over the period, the third figure if the maximum DOD (360 should be empty), the forth figure is the number of samples the average is taken over, the fith figure is the total charge in Ah, the sixth figure is the total discharge in Ah. There is a minute between samples.  
 
 I am now doing some hardware filtering so the large AC deltav voltages have dissapeared
 
 ### Sample Daily Summary statistics
 
-('timestamp', "'20140908000006 '")  
-('maxvoltages', '[3.354, 3.353, 3.357, 3.355, 3.36, 3.401, 3.362, 3.427, 26.87]')  
-('minnoload', '[3.246, 3.238, 3.243, 3.238, 3.242, 3.248, 3.25, 3.247, 25.97]')  
-('minvoltages', '[3.167, 3.145, 3.105, 3.016, 3.04, 3.108, 3.15, 3.029, 25.32]')  
-('deltav', '[0.001, 0.162, 0.299]')  
-('amps', '[-34.1, 166.5]')  
-('ah', '[108.97, 173.49]')  
+('timestamp', "'20141021000009 '")
+('maxvoltages', '[3.333, 3.339, 3.337, 3.341, 3.341, 3.332, 3.352, 3.337, 26.74]')
+('minnoload', '[3.235, 3.231, 3.235, 3.236, 3.239, 3.237, 3.248, 3.236, 25.92]')
+('minvoltages', '[3.114, 3.112, 3.093, 3.11, 3.078, 3.119, 3.117, 3.095, 24.86]')
+('deltav', '[0.006, 0.036, 0.041]')
+('amps', '[-30.6, 169.2]')
+('ah', '[164.63, 179.75, 195.61, 1400, -42.22, 48.33]')
 
-('timestamp', "'20140909000004 '")  
-('maxvoltages', '[3.341, 3.341, 3.343, 3.342, 3.349, 3.342, 3.345, 3.345, 26.76]')  
-('minnoload', '[3.247, 3.239, 3.246, 3.244, 3.247, 3.246, 3.245, 3.242, 25.98]')  
-('minvoltages', '[3.162, 3.146, 3.16, 3.077, 3.069, 3.128, 3.066, 2.963, 25.16]')  
-('deltav', '[0.001, 0.016, 0.295]')  
-('amps', '[-28.3, 124.6]')  
-('ah', '[135.04, 172.97]')  
+('timestamp', "'20141022000008 '")
+('maxvoltages', '[3.363, 3.365, 3.363, 3.369, 3.366, 3.363, 3.381, 3.364, 26.94]')
+('minnoload', '[3.259, 3.254, 3.26, 3.256, 3.256, 3.251, 3.261, 3.255, 26.11]')
+('minvoltages', '[3.194, 3.196, 3.18, 3.195, 3.172, 3.197, 3.198, 3.177, 25.53]')
+('deltav', '[0.007, 0.035, 0.035]')
+('amps', '[-25.6, 113.9]')
+('ah', '[71.18, 141.53, 210.18, 1440, -150.74, 45.36]')
 
-('timestamp', "'20140910000002 '")  
-('maxvoltages', '[3.342, 3.345, 3.348, 3.348, 3.353, 3.344, 3.35, 3.359, 26.79]')  
-('minnoload', '[3.243, 3.236, 3.243, 3.242, 3.242, 3.24, 3.242, 3.24, 25.95]')  
-('minvoltages', '[3.166, 3.174, 3.106, 3.058, 3.053, 3.132, 3.157, 3.075, 25.4]')  
-('deltav', '[0.001, 0.044, 0.302]')  
-('amps', '[-32.8, 141.5]')  
-('ah', '[149.1, 191.52]')  
+The format is the same as the summary data
 
 The program also produces a monthly and yearly summary file
