@@ -1,8 +1,8 @@
 # Welcome to the BatteryMonitor Project
 
-This project is an Open Source hardware and software project to monitor and log voltages of individual cells and overall battery parameters using a BealgleBone single board Linux computer.
+This project is an Open Source hardware and software project to monitor and log voltages of individual cells and overall battery parameters using a BealgleBone single board Linux computer. The software can also generate alarm outputs. The parameters for the alarm outputs are defined in the battery configuration file.
 
-This project requires some electronics knowledge and some soldering skills. Some knowledge about the Linux operating system and the Python programming language is useful but not essentual. 
+This project requires some electronics knowledge and some soldering skills. Some knowledge about the Linux operating system and the Python programming language is useful but not essential. 
 
 Rather than the more typical approach of a dedicated circuit I have chosen the Beaglebone due to flexibility, ease of use, software availability, cost (US$55) and reasonable power consumption. As the Beaglebone is a full blown Linux computer with networking capability and a USB host,  not only can it just log data either in its own flash memory or on microSD, if connected to the Internet either via a 3G dongle or cable ethernet or WiFi the information can be accessed via the internet and of course the Beaglebone can also be controlled and reprogrammed via the Internet.
 
