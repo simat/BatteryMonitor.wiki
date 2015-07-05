@@ -13,15 +13,25 @@
 First number is the datestamp, next 8 numbers are the individual cell voltages, next is the overall battery voltage, next is the voltage difference between the cells, next is the battery current and last is the SOC in ah.
 
 ### Sample Battery Summary statistics
+
 [current]
+
 timestamp = '20150705185209 '
+
 maxvoltages = [3.321, 3.325, 3.327, 3.317, 3.329, 3.322, 3.33, 3.33, 26.56]
+
 minnoload = [3.321, 3.325, 3.327, 3.317, 3.329, 3.322, 3.33, 3.33, 26.56]
+
 minvoltages = [3.321, 3.325, 3.327, 3.317, 3.329, 3.322, 3.33, 3.33, 26.56]
+
 deltav = [0.013, 0.013, 0.013]
+
 amps = [3.9, 3.9, 0.3]
+
 ah = [56.83, 56.83, 56.83, 0, 0.0, 0.07, 0.0]
+
 dod = [56.86, 56.86, 56.86, 6]
+
 power = [0.0, 0.001743, 0.00013, 0.001873]
 
 [hour]
