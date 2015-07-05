@@ -1,6 +1,6 @@
 # Welcome to the BatteryMonitor Project
 
-This project is an Open Source hardware and software project to monitor and log voltages of individual cells and overall battery parameters using a BealgleBone single board Linux computer. The software can also generate alarm outputs. The parameters for the alarm outputs are defined in the battery configuration file.
+This project is an Open Source hardware and software project to monitor and log voltages of individual cells, overall battery parameters and if you add two current shunts you can log battery SOC, power generated and used with a BeagleBone single board Linux computer. The software can also generate alarm outputs. The parameters for the alarm outputs are defined in the battery configuration file.
 
 This project requires some electronics knowledge and some soldering skills. Some knowledge about the Linux operating system and the Python programming language is useful but not essential. 
 
