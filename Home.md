@@ -10,6 +10,8 @@ Using the ADS1115 four channel 16 bit A/Ds makes the interface between the batte
 
 Some sample output from the program can be found [here](https://github.com/simat/BatteryMonitor/wiki/Sample-Output)
 
+Information on battery data that can be accessed via a web browser is [here](https://github.com/simat/BatteryMonitor/wiki/Web-Browser-Code) 
+
 If you keen to continue look [here](https://github.com/simat/BatteryMonitor/wiki/Getting-Started)
 
 If you want to ask a question, leave some feedback, ask for a new feature or improvement, or make a suggestion use the [Issues](https://github.com/simat/BatteryMonitor/issues) tool of this website
