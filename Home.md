@@ -2,7 +2,7 @@
 
 This project is an Open Source hardware and software project to monitor and log voltages of individual cells, overall battery parameters and if you add two current shunts you can log battery SOC, power generated and used with a BeagleBone single board Linux computer. The software can also generate alarm outputs. The parameters for the alarm outputs are defined in the battery configuration file.
 
-I have also written some webpages to display batery information on any web browser via the internet. 
+I have also written some webpages to display battery information on any web browser via the internet. 
 
 For those that don't need or want all the IO and additional memory that the Beaglebone Black offers I see no reason why this project could not be run on the various models of the Raspberry Pi including maybe even the Raspberry Pi Zero which could cut the cost to below $50, or any Linux computer which has an accessable built in I2C bus, might even be possible to run it on your router running OpenWRT or something similar.
 
