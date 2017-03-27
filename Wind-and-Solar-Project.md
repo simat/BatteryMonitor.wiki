@@ -10,7 +10,7 @@ There are systems you can probably buy that would do a lot of fancy things for m
 
 Simon’s code has been absolutely perfect for my application.  With a few tweaks here and there to adjust for my needs, I now have historical data in a readable format.  
 
-Here are some sample graphs of this data.
+Here are some sample graphs of this ![](http://orig09.deviantart.net/6241/f/2017/085/3/3/wind_solar_graph_by_harmongt01-db3o5y0.jpg)
 
 Both graphs are on the same timeline, about 1.5hrs and plotting in realtime from the data on the Beaglebone SD card.  The top graph shows input in current (Amps) from wind and solar.  Solar is orange, wind is blue.  I only have a couple of 100W solar panels so far so it doesn’t look too impressive now.  As you can see the input from my two small wind turbines is quite active.  Reaching into the 40 to 60A ranges today.  The bottom graph is the voltage of the battery bank which is comprised of eight deep-cycle marine batteries in parallel (12V bank).  In the graph you can see the voltage reaches full at around 13.8VDC, then the solar charge controller dumps the battery voltage till they are around 12.8VDC.  On a windy day like this it is reaching full and dumping about every 12 to 15min.  I plan to split the wind generators onto separate monitoring points and also add current monitoring points for my load which is an inverter to power an electric water heater (preheater to my main water heater).  Another load in the future will be for off grid power (long term goal).
   
