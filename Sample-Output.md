@@ -18,11 +18,17 @@ First number is the datestamp, next 8 numbers are the individual cell voltages, 
 
 ###Sample Battery Summary statistics
 [current]
+
 timestamp = '20170501213100 '
+
 maxvoltages = [3.293, 3.291, 3.293, 3.292, 3.297, 3.292, 3.3, 3.298, 26.39]
+
 maxnocharge = [3.293, 3.291, 3.293, 3.292, 3.297, 3.292, 3.3, 3.298, 26.39]
+
 minnoload = [3.293, 3.291, 3.293, 3.292, 3.297, 3.292, 3.3, 3.298, 26.39]
+
 minvoltages = [3.293, 3.291, 3.293, 3.292, 3.297, 3.292, 3.3, 3.298, 26.39]
+
 deltav = [0.009, 0.009, 0.009]
 ioutmax = [3.4, 0.0, 3.4]
 kwoutmax = [0.09, 0.001, 0.089]
