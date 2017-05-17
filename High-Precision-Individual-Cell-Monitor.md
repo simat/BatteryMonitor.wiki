@@ -1,3 +1,5 @@
+If you want high precision individual cell monitoring keep reading, if you want just overall battery, current and power monitoring look here.
+
 ## Firstly you will need to get all the bits you need.
 
 1. Beaglebone computer, can be purchased from here [Adafruit Beaglebone](http://www.adafruit.com/category/75)
