@@ -1,0 +1,1 @@
+If you want high precision individual cell monitoring keep reading, if you want just overall battery, current and power monitoring look here
