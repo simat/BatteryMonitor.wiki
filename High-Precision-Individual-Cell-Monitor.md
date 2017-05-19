@@ -1,4 +1,4 @@
-If you want high precision individual cell monitoring keep reading, if you want just overall battery, current and power monitoring look here.
+If you want high precision individual cell monitoring keep reading, if you want just overall battery, current and power monitoring [look here](https://github.com/simat/BatteryMonitor/wiki/Getting-Started).
 
 ## Firstly you will need to get all the bits you need.
 
