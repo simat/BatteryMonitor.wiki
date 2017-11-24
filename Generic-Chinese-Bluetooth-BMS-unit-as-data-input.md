@@ -12,4 +12,10 @@ Another option if you don't want to use git is to download the file as a zip fil
 To run the software you will need [python3](https://www.python.org/downloads/) on your system
 If you want to use my program over the internet you will have to set up a Web Server and PHP on your machine.
 
-If you use git clone a directory BatteryMonitor will be created with all the software in it, change to this directory, 
+If you use git clone a directory BatteryMonitor will be created with all the software in it, change to this directory and set up battery.cfg and the summary file to suit your system.
+
+You should now be able to run my software with the command  
+**python3 batteries.py [ah]**  
+where ah is the current DOD of the battery (0=full), if no argument given my program will use the current DOD from the sample file.
+
+If you have any problems or questions use the git messaging system.
