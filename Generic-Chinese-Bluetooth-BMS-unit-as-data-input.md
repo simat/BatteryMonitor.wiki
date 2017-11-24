@@ -18,4 +18,4 @@ You should now be able to run my software with the command
 **python3 batteries.py [ah]**  
 where ah is the current DOD of the battery (0=full), if no argument given my program will use the current DOD from the sample file.
 
-If you have any problems or questions use the git messaging system.
+If you have any problems or questions use the [git messaging system](https://github.com/issues).
