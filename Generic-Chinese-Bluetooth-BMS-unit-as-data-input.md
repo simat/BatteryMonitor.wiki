@@ -1,0 +1,1 @@
+There are a number of generic Bluetooth BMS units based around the TI BQ76940 BMS controller with different co
