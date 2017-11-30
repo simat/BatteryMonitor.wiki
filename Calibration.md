@@ -7,15 +7,14 @@ measured =  [0.0, 3.305, 6.604, 9.910, 13.217, 16.526, 19.844, 23.171, 26.494]
 displayed = [0.0, 3.278, 6.583, 9.873, 13.156, 16.474, 19.789, 23.094, 26.424]  
 parameters.
 
-Fine offset calibration adjustment is done using the   
-measureddelta =  [ 0.00, 3.305, 3.297, 3.302, 3.302, 3.310, 3.314, 3.323, 3.317]  
-displayeddelta = [-0.00, 3.304, 3.299, 3.306, 3.306, 3.310, 3.317, 3.327, 3.323]  
-Parameters.
+Fine offset calibration adjustment is done using the delta readings 
+delta = [0.003, -0.003, -0.007, 0.011, -0.002, 0.007, 0.004, -0.005]
+
 
 ### Adjustment of Raw Data
 Raw battery data is first adjusted by calculating the ratio between the 'measured' values (values measured with an accurate multimeter) and the 'displayed' (values displayed by the Beaglebone at the same time as measured with the multimeter) and multiplying the raw value by the ratio.
 
-This corrected data then has the fine offset (the difference between the 'measureddelta' and 'displayeddelta') added to the reading to give the corrected reading.
+This corrected data then has the fine offset added to the reading to give the corrected reading.
 
 ### Calibration procedure
 1. ssh to the Beaglebone
