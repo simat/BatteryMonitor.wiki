@@ -9,8 +9,14 @@ There is a sample config file for a 12S battery called battery12cellBMS.cfg, cop
 The best way to get my software is to [install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your system, change directory to where you want to install the software and install it with the command  
 **git clone https://github.com/simat/BatteryMonitor.git**  
 Another option if you don't want to use git is to download the file as a zip file from [here](https://github.com/simat/BatteryMonitor/archive/master.zip)
-To run the software you will need [python3](https://www.python.org/downloads/) on your system
-If you want to use my program over the internet you will have to set up a Web Server and PHP on your machine.
+To run the software you will need [python3](https://www.python.org/downloads/) on your system.
+
+If you want to access the output from my program over the internet you will have to set up a Web Server and PHP on your machine. Then copy the files **batday.php** and **battery.php** to the WWW server root directory or make a link to them or whatever. Edit the line 
+$config = file_get_contents("/home/simat/gadgets/bms/BatteryMonitor/battery.cfg");
+at the beginning of **batday.php** to point to the location of your battery config file
+and edit
+$myfile = fopen("/home/simat/gadgets/bms/BatteryMonitor/data", "r") or die("Unable to open file!");
+at the beginning of **battery.php**.
 
 If you use git clone a directory BatteryMonitor will be created with all the software in it, change to this directory and set up battery.cfg and the summary file to suit your system.
 
