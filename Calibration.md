@@ -7,7 +7,7 @@ measured =  [0.0, 3.305, 6.604, 9.910, 13.217, 16.526, 19.844, 23.171, 26.494]
 displayed = [0.0, 3.278, 6.583, 9.873, 13.156, 16.474, 19.789, 23.094, 26.424]  
 parameters.
 
-Fine offset calibration adjustment is done using the delta readings 
+Fine offset calibration adjustment is done using the delta readings  
 delta = [0.003, -0.003, -0.007, 0.011, -0.002, 0.007, 0.004, -0.005]
 
 
