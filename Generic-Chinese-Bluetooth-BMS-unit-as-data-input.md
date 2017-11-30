@@ -11,7 +11,9 @@ The best way to get my software is to [install git](https://git-scm.com/book/en/
 Another option if you don't want to use git is to download the file as a zip file from [here](https://github.com/simat/BatteryMonitor/archive/master.zip)
 To run the software you will need [python3](https://www.python.org/downloads/) on your system.
 
-If you want to access the output from my program over the internet you will have to set up a Web Server and PHP on your machine. Then copy the files **batday.php** and **battery.php** to the WWW server root directory or make a link to them or whatever. Edit the line  
+If you want to access the output from my program over the internet you will have to set up a Web Server and PHP on your machine. Then copy the files **batday.php** and **battery.php** to the WWW server root directory or make a link to them or whatever.
+
+Edit the line  
 $config = file_get_contents("/home/simat/gadgets/bms/BatteryMonitor/battery.cfg");  
 at the beginning of **batday.php** to point to the location of your battery config file  
 and edit  
