@@ -20,7 +20,7 @@ and edit
 $myfile = fopen("/home/simat/gadgets/bms/BatteryMonitor/data", "r") or die("Unable to open file!");  
 at the beginning of **battery.php**.
 
-If you use git clone a directory BatteryMonitor will be created with all the software in it, change to this directory and set up battery.cfg and the summary file to suit your system.
+If you used git clone a directory BatteryMonitor will be created with all the software in it, change to this directory and set up battery.cfg and the summary file to suit your system.
 
 You should now be able to run my software with the command  
 **python3 batteries.py [ah]**  
