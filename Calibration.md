@@ -21,7 +21,10 @@ This corrected data then has the fine offset added to the reading to give the co
 
 1. Disconnect any variable loads or power sources from the battery that will change the voltages.
 
-1. Start the calibration software with the command 'python calibrate.py'
+1. Make sure my BMS software has been running for a minute or so and is configured to log data to a log file. The calibrate software uses the logged data to calculate the current voltages and current.
+
+1. Firstly perform the course voltage with the command  
+    python3 calvcourse.py    
 
 1. Measure with an accurate multimeter the value of each battery cell relative to the battery negative. To improve the overall accuracy make sure that all the readings taken with the multimeter are done on the same range so if your multimeter will only read to say 21.999 volts before changing range and you need to measure voltages higher than this take all the readings to say 12 volts then take the readings above twelve volts relative to the 12 volt battery cell and add the twelve volt reading to get the total reading.
 
