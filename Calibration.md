@@ -22,8 +22,7 @@ This corrected data then has the fine offset added to the reading to give the co
 
 1. Make sure my BMS software has been running for a minute or so and is configured to log data to a log file. The calibrate software uses the logged data to calculate the voltages and current.
 
-1. Firstly perform the course voltage with the command  
-    python3 calvcourse.py    
+1. Firstly perform the course voltage with the command  **python3 calvcourse.py**      
 Measure with an accurate multimeter the value of each battery cell relative to the battery negative. To improve the overall accuracy make sure that all the readings taken with the multimeter are done on the same range.
 
 1. Secondly do the fine calibration using **python3 calvfine** which allows you to calibrate each cell individually or if all the cells in your battery are the same voltage use **python3 calvfineall**
