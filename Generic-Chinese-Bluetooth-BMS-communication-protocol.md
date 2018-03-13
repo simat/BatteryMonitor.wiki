@@ -1,7 +1,7 @@
 
 This is the command sequence sent by the JBDTools software to obtain the battery information. It is a binary string which in HEX format is. I have added the EOLs for clarity.
-DD A5 03 00 FF FD 77  
-DD A5 04 00 FF FC 77  
+DD A5 03 00 FF FD 77   
+DD A5 04 00 FF FC 77   
 DD A5 05 00 FF FB 77  
 
 First two bytes are the header, bytes 3 and 4 are the command, bytes 5 and 6 are the checksum, the last byte is the EOR.
