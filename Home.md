@@ -11,6 +11,6 @@ The software can get data input and output commands to/from multiple sources at 
 
 2. Hardware that I have designed using the Texas Instruments ADS1115. Details of this can be found [here](https://github.com/simat/BatteryMonitor/wiki/Hardware-Design-using-TI-ADS1115-analog-to-digital-converters)
 
-1. The Voltronic/Axpert/PIP inverter/chargers (only in the testing branch at present). Details on how to set this up can be found [here](https://github.com/simat/BatteryMonitor/wiki/Voltronic-Axpert-PIP-inverter-chargers-&-Generic-Chinese-bluetooth-BMS)
+1. The Voltronic/Axpert/PIP inverter/chargers. Details on how to set this up can be found [here](https://github.com/simat/BatteryMonitor/wiki/Voltronic-Axpert-PIP-inverter-chargers-&-Generic-Chinese-bluetooth-BMS)
 
 If you want to ask a question, leave some feedback, ask for a new feature or improvement, or make a suggestion use the [Issues](https://github.com/simat/BatteryMonitor/issues) tool of this website
