@@ -1,6 +1,6 @@
 # Welcome to the BatteryMonitor Project
 
-This project is an Open Source hardware and software project to monitor and log individual battery cell voltages, current from multiple sources and loads, calculate power generated and consumed by each source and load and keep track of battery SOC. The software can also generate alarm outputs.  I have also written some webpages to display battery information on any web browser via the internet.
+This project is an Open Source hardware and software project to monitor and log individual battery cell voltages, current from multiple sources and loads, calculate power generated and consumed by each source and load and keep track of battery SOC. The software can also generate alarm outputs, control external loads and send control other equipment. All the inputs and outputs are configured via a configuration file so that special code is not needed for different configurations.  I have also written some webpages to display battery information on any web browser via the internet.
 
 Information on battery data that can be accessed via a web browser is [here](https://github.com/simat/BatteryMonitor/wiki/Web-Browser-Code) 
 
