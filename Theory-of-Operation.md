@@ -1,4 +1,4 @@
-### Design Principles
+## Design Principles
 The core of the software is designed so that configuration and customising is done within one config file **battery.cfg** rather than by having multiple versions of the software.
 
 Interfacing to different hardware is done via software drivers, currently I have written drivers for
