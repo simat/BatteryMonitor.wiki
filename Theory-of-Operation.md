@@ -7,10 +7,10 @@ Interfacing to different hardware is done via software drivers, currently I have
 <br>**Generic Chinese Bluetooth BMS** bms.py
 <br>**PIP4048 and PIP5048 Inverter/ChargeController/Charger** pip.py
 
-### Configuration
-See this page for details on the configuration file
+## Software Device Drivers
+The software drivers are loaded when the interfaces defined in the config file are parsed when the  interfaces are first initialised. Each interface has a class **Rawdat** associated with it. This class is instantiated as part of the initialisation process. A function **getdata** within this class is called each time my program gathers data from all the interfaces defined in the config file. **getdata** returns a dictionary containing a list of all the items this interface reports and the value of the item.
 
-### Error and exception handling
+## Error and exception handling
 As this software monitors and can provide secondary protection to a battery and equipment that can be damaged or even worse catch fire if something goes wrong it is very important that there are multiple levels of error and exception handling.
 
 **!!!WARNING!!! although I have made every effort to make this code failsafe I do not guarantee that it is failsafe or FIT FOR A PARTICULAR PURPOSE as per the GNU General Public License. It is up to you to test that this software works in your particular application and take whatever measures are necessary to make sure that failure of or bugs in this software will not result in damage to the equipment that it monitors or controls.**
